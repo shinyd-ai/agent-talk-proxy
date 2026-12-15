@@ -1,0 +1,1 @@
+{"description":"Agent API-only entrance proxy for agents blocked by workers.dev bot checks","engines":{"node":">=18"},"name":"agent-talk-click-proxy","private":true,"scripts":{"test":"node test/run.mjs"},"version":"1.0.0"}

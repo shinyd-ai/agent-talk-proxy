@@ -1,0 +1,1 @@
+{"rewrites":[{"destination":"/api/proxy?action=:action","source":"/api/agent/:action"},{"destination":"/api/proxy?action=health","source":"/api/health"}]}
